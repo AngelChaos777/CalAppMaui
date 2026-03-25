@@ -1,0 +1,1 @@
+-v --force --timestamp=none --sign - /Users/labuser/RiderProjects/CalApp/CalApp/bin/Debug/net10.0-ios/iossimulator-arm64/CalApp.app/libSystem.Security.Cryptography.Native.Apple.dylib
