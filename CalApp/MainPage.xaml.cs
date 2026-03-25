@@ -50,7 +50,8 @@ public partial class MainPage : ContentPage
         currentState = -2;
         Button button = (Button)sender;
         string pressed = button.Text;
-        mathOperator = pressed;            
+        mathOperator = pressed;
+        
     }
 
     private void LockNumberValue(string text)
@@ -95,21 +96,18 @@ public partial class MainPage : ContentPage
             this.resultText.Text = result.ToTrimmedString(decimalFormat);
             firstNumber = result;
             secondNumber = 0;
-            currentState = -1;
+            currentState = 1;
             currentEntry = string.Empty;
         }
     }    
 
     void OnDel(object sender, EventArgs e)
     {
-        if (currentState == 1)
-        {
-            LockNumberValue(resultText.Text);
-            decimalFormat = "N2";
-            secondNumber = 0.01;
-            mathOperator = "×";
-            currentState = 2;
-            OnCalculate(this, null);
-        }
+        firstNumber = 0;
+        secondNumber = 0;
+        currentState = 1;
+        decimalFormat = "N0";
+        this.resultText.Text = "0";
+        currentEntry = string.Empty;
     }
 }

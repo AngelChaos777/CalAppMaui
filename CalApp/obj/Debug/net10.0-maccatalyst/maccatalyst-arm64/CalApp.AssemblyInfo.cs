@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CalApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+eaec2fd622ebe1e3cc24b2bcf1fde4aa23de9ff8")]
 [assembly: System.Reflection.AssemblyProductAttribute("CalApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CalApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
